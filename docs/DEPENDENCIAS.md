@@ -2,7 +2,7 @@
 
 Inventario de la configuración revisada del repositorio. Las versiones UPM proceden de [`manifest.json`](../Packages/manifest.json) y [`packages-lock.json`](../Packages/packages-lock.json). Las bibliotecas de `Assets` se han contrastado con `git ls-files`; las carpetas locales ignoradas no se consideran contenido que vaya a recibir quien descargue GitHub.
 
-Este documento enumera dependencias declaradas y distribuidas. Que un paquete figure en el manifiesto no demuestra que todas sus funciones se utilicen durante una partida. Para instalar el proyecto, sigue el [manual](INSTALACION.md).
+Documento técnico de consulta para el autor. Enumera las dependencias declaradas y distribuidas, y conserva las comprobaciones pendientes antes de la entrega. La guía destinada al tribunal es el [manual de instalación y puesta en marcha](INSTALACION.md).
 
 ## Entorno y restauración
 
@@ -234,14 +234,33 @@ Conserva los JSON y recursos enlazados por Inspector aunque no estén en `Resour
 
 El juego como invitado no lee ni escribe en el Worker. Los minijuegos revisados no requieren un despliegue de Solidity, un nodo local ni enviar transacciones para funcionar. El cliente de persistencia utiliza HTTP y firmas; el servidor no está incluido.
 
-Las cuentas, permisos y límites de terceros se configuran fuera del repositorio. Consulta el [manual](INSTALACION.md) para los campos concretos, la API de persistencia y las incidencias de referencias ausentes. No se ha verificado la disponibilidad de los servicios originales.
+Las cuentas, permisos y límites de terceros se configuran fuera del repositorio y corresponden al autor. Antes de la evaluación debe comprobarse la disponibilidad de los servicios configurados. Esta revisión no ha verificado su funcionamiento.
 
 ## Elementos locales que no son requisitos de instalación
 
 - `Library`, `Temp`, `Logs`, `UserSettings`, `.sln` y `.csproj` son archivos generados o locales.
 - Los `.csproj` locales con nombre Fungus no corresponden a una dependencia declarada ni a una carpeta de scripts Fungus versionada en la revisión analizada.
 - `Tools/` y el script de depuración local detectado no estaban versionados durante esta revisión; no se consideran un paso de instalación de GitHub. No se necesita Python para abrir el proyecto publicado.
-- Las carpetas `Assets/Cartoon_Texture_Pack` y `Assets/ChainPack` están excluidas por `.gitignore`. Se ha encontrado una referencia al primer paquete: consulta las incidencias del manual. No se ha encontrado una referencia GUID resoluble a ChainPack en la copia revisada.
+- Las carpetas `Assets/Cartoon_Texture_Pack` y `Assets/ChainPack` están excluidas por `.gitignore`. Se ha encontrado una referencia al primer paquete: consulta las comprobaciones para el autor que figuran a continuación. No se ha encontrado una referencia GUID resoluble a ChainPack en la copia revisada.
+
+## Comprobaciones del autor antes de la entrega
+
+Estas comprobaciones corresponden al autor antes de entregar el proyecto. El tribunal debe recibir una copia preparada para abrir y ejecutar siguiendo el manual de instalación. Los hallazgos proceden de una revisión estática; no se ha validado una importación limpia ni una ejecución del juego.
+
+| Hallazgo | Evidencia e impacto | Acción recomendada |
+| --- | --- | --- |
+| GUID antiguo de BlockMiner en Build Settings | `EditorBuildSettings.asset` usa `39d071d1501b7508583fd34cde6678f9`, mientras que el `.meta` actual tiene `d56dc6e03f6df8a4ca0e583282eb92ca`. La ruta sí coincide. | Quita y vuelve a añadir BlockMiner en Build Settings, conserva su posición y guarda la configuración. |
+| Dependencia de un recurso ignorado por Git | El GUID `794f0e9f14d08e0429b8fcc936e4e6b9` aparece en `overlayBackground` de DialogueOverlay y de PoolTrader. En la copia local corresponde a `Assets/Cartoon_Texture_Pack/_MaterialLibrary/Presentation_Sphere.FBX`, dentro de una carpeta excluida por `.gitignore`. | Reasigna el campo a un GameObject de fondo adecuado e incluido en el proyecto. DialogManager accede a él sin comprobar null en varios puntos, por lo que puede provocar excepciones. Si se decide distribuir el recurso original, revisa primero sus condiciones y conserva sus `.meta`. |
+| Sprite no localizado | GUID `2228e8ce650f975fc8cd997133d7a90f` en el campo `m_Sprite` de DialogueOverlay y endScreen. No se ha encontrado un `.meta` correspondiente en Assets ni en los paquetes de la caché revisada. | Recupera el sprite con su `.meta` original o asigna otro sprite incluido desde el Inspector. |
+| Otro sprite no localizado | GUID `293ea99364d49ac99a6817f4118dfb77` en `Stand.prefab`, campo `m_Sprite`. | Recupera o reasigna el sprite y comprueba las instancias del puesto en el mapa. |
+| Servicios configurados con IDs del proyecto original | Client ID serializado en MainMenu y Project ID de Reown dentro de WalletConnector. | Usa identificadores propios para una instalación independiente. |
+| Backend externo sin código de servidor | Solo se incluye el cliente de `game-persistence.tutorialblockchain.workers.dev`. | Comprueba que el servicio configurado esté disponible durante la evaluación. El acceso como invitado permite la prueba sin guardado remoto. |
+| Define de wallet limitado a Standalone | `scriptingDefineSymbols` solo declara `THIRDWEB_REOWN` para Standalone. | Añádelo en las otras plataformas donde se vaya a probar la wallet. |
+| Redes diferentes para conectar y consultar saldo | Chain Id 1 en la escena; `GetBalance(421614)` en código. | Decide la red de prueba y alinea ambos valores si corresponde. |
+| Color Space Linear y requisito documentado de Reown | El proyecto guarda Linear; la documentación de instalación de Reown consultada pide Gamma. | Si hay problemas visuales en AppKit, contrasta la compatibilidad de 1.5.1 y prueba Gamma en una copia, revisando también el aspecto del juego. No se ha comprobado un fallo visual en ejecución. |
+| Restos locales que no representan dependencias publicadas | Hay proyectos de solución generados para Fungus, pero no una carpeta Fungus ni referencias `using Fungus` en los scripts del juego revisados. | No instales Fungus solo por esos `.csproj`; regenera la solución desde Unity si el IDE conserva referencias antiguas. |
+
+La comparación con la caché permitió resolver referencias a scripts y shaders de Unity que no están en `Assets`. Los GUID anteriores son los que permanecen sin resolver en el contenido versionado revisado; una comprobación estática no detecta todos los posibles campos sin asignar ni sustituye la inspección visual en Unity.
 
 ## Fuentes y actualización
 
