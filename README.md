@@ -6,7 +6,8 @@ Proyecto educativo desarrollado en Unity sobre blockchain y contratos inteligent
 
 Siga el [manual de instalación y puesta en marcha](docs/INSTALACION.md). Explica paso a paso cómo instalar **Unity 2022.3.62f3**, descargar el proyecto y ejecutarlo desde el editor.
 
-Para comenzar la prueba, abra **Assets > Scenes > MainMenu**, pulse **Play** y seleccione **Jugar (sin wallet)** / **Play (no wallet)**.
+Para ejecutar el juego dentro del editor de unity, abra **Assets > Scenes > MainMenu**, pulse **Play** y seleccione **Jugar (sin wallet)** / **Play (no wallet)**.
+Para ejecutar el juego como aplicación ejecutable, se encuentra un archivo .exe en ___.
 
 ## Documentación técnica
 
