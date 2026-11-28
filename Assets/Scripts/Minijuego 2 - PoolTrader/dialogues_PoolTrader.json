@@ -2,14 +2,14 @@
   "dialogues": [
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "¡Bienvenido a Pool Trader!",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Hoy vas a aprender a moverte dentro de un pequeño mercado de activos digitales.",
       "evento": ""
     },
@@ -28,38 +28,38 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "No. Vamos a empezar desde cero.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Primero entenderás qué estás comprando y vendiendo.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Después veremos cómo ocurre todo esto en la blockchain.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y finalmente aprenderás cómo aprovechar los movimientos del mercado.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Empecemos por lo más importante.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "En este juego vas a encontrarte con dos tokens utilizados en una red ERC-20, como WBTC (<sprite=\"BTC\" index=0>) y ETH (<sprite=\"ETH\" index=0>).",
       "evento": ""
     },
@@ -72,32 +72,32 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Un token es, básicamente, un activo digital que puede ser transferido entre usuarios.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "También puede utilizarse dentro de un sistema.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Puede representar múltiples cosas, desde ideas o bromas hasta activos físicos.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "También puede representar acciones, o incluso otras criptomonedas.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Puedes imaginarlo como una ficha digital.",
       "evento": "LiveUserAmnt"
     },
@@ -110,14 +110,14 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Muy sencillo. Tú simplemente los vas a intercambiar.",
       "evento": "LiveUserAmnt"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Para ello tendrás que pagar una pequeña comisión que llamamos fee.",
       "evento": ""
     },
@@ -130,20 +130,20 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "¡Exacto!",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Una fee es una tarifa que pagas por operar en la blockchain.",
       "evento": "LiveFeesContainer"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Es una tasa variable, por lo que puede ser distinta con el tiempo.",
       "evento": ""
     },
@@ -156,44 +156,44 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Tranquilo, me he encargado de traer un par de bolsas para tí",
       "evento": "ETH_bag_icon"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Con estas bolsas podrás realizar tus primeros intercambios.",
       "evento": "sumarBolsas"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Aunque siempre puedes obtener más en tu turno de convertir.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Estas bolsas son tu forma de intercambiar tokens.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Sin ellas no podrás comprar ni vender, así que asegúrate de tener unas cuantas contigo en todo momento.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Además, las monedas que acumules en tu resultado final se transformarán en nuevas bolsas.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y lo harán a un cambio generoso.",
       "evento": ""
     },
@@ -206,20 +206,20 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "En este lugar, hay personas que quieren unos tokens y otras que quieren tokens diferentes.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Por ejemplo, alguien puede tener WBTC (<sprite=\"BTC\" index=0>), la moneda naranja, y querer ETH (<sprite=\"ETH\" index=0>)",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Otra persona puede tener ETH (<sprite=\"ETH\" index=0>), la moneda azul, y preferir WBTC (<sprite=\"BTC\" index=0>).",
       "evento": ""
     },
@@ -232,32 +232,32 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Puede querer utilizarlo, guardarlo o intercambiarlo después.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "O simplemente pensar que su valor puede aumentar.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "No necesitas conocer el motivo exacto de cada persona.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Lo importante es que diferentes personas quieren intercambiar diferentes activos digitales.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Esos activos digitales son los tokens.",
       "evento": ""
     },
@@ -276,26 +276,26 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "¡Exacto!",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Lo que debes entender es que los tokens son activos digitales cuyo precio fluctúa.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Las personas los intercambian porque tienen diferentes necesidades, objetivos o expectativas sobre su valor.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "¡Y eso es lo fundamental que debes recordar!",
       "evento": ""
     },
@@ -308,38 +308,38 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Aquí está la parte interesante.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "En la vida real, si tú quieres comprar un anillo, tienes que encontrar a otra persona que te lo venda.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Aquí no sucede exactamente así. No necesitas encontrar personalmente a alguien que quiera hacer el intercambio contrario.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Todo esto es gracias a la existencia de la liquidity pool.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Imagina la pool como un lugar con dos grandes depósitos similar a este:",
       "evento": "PoolElements"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Cada uno tiene un token distinto para que los usuarios puedan intercambiarlos entre sí.",
       "evento": ""
     },
@@ -352,14 +352,14 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Los liquidity providers, o proveedores de liquidez.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Son usuarios que aportan activos a la pool para que otros puedan realizar intercambios.",
       "evento": ""
     },
@@ -378,38 +378,38 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Exactamente. Puedes imaginarlo como una tienda de intercambio de libros.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Los liquidity providers llenan las estanterías, que equivalen a los depósitos de la pool.",
       "evento": "PoolElements"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Fíjate como ahora hay la misma cantidad de cada tipo de token en ambos depósitos.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "",
       "evento": "LivePoolsAssets"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Los traders vienen a comprar y vender, dejando unos 'libros' y llevándose otros.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y la librería, que equivaldría a la pool de liquidez, hace posible esos intercambios.",
       "evento": ""
     },
@@ -422,32 +422,32 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "extranezaProfe3",
       "text": "En absoluto",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "En un sistema real, aportar liquidez exige recompensas, por cada intercambio.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Volviendo al ejemplo de la librería, imagina estas comisiones como un pequeño coste.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Ese coste se lo lleva el propietario de la librería por facilitar el lugar donde intercambias los libros, que es mayor a mas libros tenga disponibles.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "No obstante, en este minijuego, para facilitar las cosas, no las tomaremos en cuenta.",
       "evento": ""
     },
@@ -460,7 +460,7 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "extranezaProfe3",
       "text": "Esos depósitos se llaman pool de liquidez, recuerda",
       "evento": ""
@@ -474,7 +474,7 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "extranezaProfe3",
       "text": "Tokens. Lo que se intercambia son tokens, sigue...",
       "evento": ""
@@ -488,7 +488,7 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "¡Muy bien! A los usuarios que hacen esto los llamamos traders, ¿recuerdas?",
       "evento": ""
@@ -502,14 +502,14 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "¡Efectivamente! Lo más importante es que una liquidity pool es una reserva de tokens mantenida por usuarios llamados liquidity providers.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "De ellos depende su funcionamiento. Gracias a ellos, los traders pueden realizar intercambios.",
       "evento": ""
     },
@@ -523,50 +523,50 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "JAJAJ, me encantan tus preguntas.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Supongamos dos tokens. Tú tienes WBTC (<sprite=\"BTC\" index=0>)",
       "evento": "BTC_amnt"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y quieres obtener ETH (<sprite=\"ETH\" index=0>)",
       "evento": "ETH_amnt"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "El precio se encuentra actualmente en 1 BTC (<sprite=\"BTC\" index=0>) por 1 ETH (<sprite=\"ETH\" index=0>)",
       "evento": "LivePriceContainer"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Pulsarás el botón de vender, entregando BTC (<sprite=\"BTC\" index=0>) a la pool",
       "evento": "Sell_A"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Adelante, púlsalo",
       "evento": "esperarAccionSell"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Muy bien! fíjate como a cambio, recibes ETH (<sprite=\"ETH\" index=0>).",
       "evento": "ETH_amnt"
     },
@@ -579,32 +579,32 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Sí, pero hay una diferencia importante.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "La pool no tiene una cantidad infinita de activos.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Cada vez que alguien compra un activo, la cantidad disponible dentro de la pool cambia. ",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Fíjate como las cantidades ya no son iguales",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "",
       "evento": "LivePoolsAssets"
     },
@@ -617,62 +617,62 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Exactamente.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Imagina que hay mucha gente comprando ETH (<sprite=\"ETH\" index=0>).",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Cada intercambio va reduciendo la cantidad de ETH (<sprite=\"ETH\" index=0>) disponible en la pool.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y aumentando la cantidad del activo del otro depósito que utilizan para comprar",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Por eso el precio cambia. Fíjate que ahora hay mas BTC (<sprite=\"BTC\" index=0>) que ETH (<sprite=\"ETH\" index=0>)",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "",
       "evento": "LivePoolsAssets"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Esto es porque depositaste una moneda de BTC (<sprite=\"BTC\" index=0>) y sustrajiste CASI otra de ETH (<sprite=\"ETH\" index=0>)",
       "evento": "PoolElements"
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Fíjate que no has sustraido 1 ETH (<sprite=\"ETH\" index=0>) completo.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Esto se debe a que, hay suficientemente pocas monedas para que, comprando 1, tu precio efectivo no sea exactamente 1:1, sino ligeramente menor, 1:0,93",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Fíjate como el precio general ha cambiado también",
       "evento": "LivePriceContainer"
     },
@@ -685,26 +685,26 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Piensa en la pool como un recipiente.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Si sacas de un lado y añades en otro, el equilibrio cambia.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Esto provoca que cada intercambio tenga unas condiciones diferentes.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "En otras palabras, cada intercambio pagará un precio algo distinto al anterior",
       "evento": ""
     },
@@ -717,26 +717,26 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Correcto. Aunque a veces haya poca diferencia, el precio rara vez es exacto al anterior",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Pero tampoco necesitas memorizar una fórmula para jugar.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Solo recuerda esta regla:",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Cada intercambio modifica el estado de la pool y, por tanto, el precio.",
       "evento": "LivePriceContainer"
     },
@@ -749,44 +749,44 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Sí. Y eso será muy importante.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Lo importante es que cada intercambio cambia las cantidades de activos de la pool.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y esos cambios hacen que el precio pueda moverse.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "A más llenos estén los depósitos, menos pronunciadas serán estas variaciones de precios.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Si, en cambio, están muy vacíos, un pequeño intercambio puede cambiar el precio drásticamente.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Recuerda que los depósitos son estos",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "",
       "evento": ""
     },
@@ -799,14 +799,14 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "extranezaProfe3",
       "text": "No tan rápido.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Tú no eres el único que opera.",
       "evento": ""
     },
@@ -819,32 +819,32 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Muchos. Se llaman traders, ¿recuerdas?",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Durante la partida, estos traders también realizarán intercambios.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Algunos comprarán BTC (<sprite=\"BTC\" index=0>).",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Otros comprarán ETH (<sprite=\"ETH\" index=0>).",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y sus operaciones también modificarán la pool y, por consecuencia, el precio.",
       "evento": "TraderCircle"
     },
@@ -857,20 +857,20 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Exactamente.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y eso significa que no puedes controlarlo.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Solo puedes reaccionar a lo que está ocurriendo.",
       "evento": ""
     },
@@ -883,38 +883,38 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Correcto, pero sobre todo en cómo cambian las proporciones de la pool.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Porque una buena oportunidad puede aparecer precisamente después de la operación de otro trader.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Tu objetivo no es predecir cada movimiento.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Es aprender a reconocer cuándo tienes una oportunidad que aprovechar para conseguir más tokens.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Lo importante es que juegas contra otros traders, que también modifican las proporciones de la pool.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Creando así oportunidades para ti.",
       "evento": ""
     },
@@ -933,38 +933,38 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "sorpresaProfe2",
       "text": "Aquí es donde entra nuestro sistema de turnos.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Cada turno tiene cuatro fases, siempre en este orden.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Primero: Traders.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Después: Conversión.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Luego: Intercambio del jugador.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Y finalmente: Liquidity providers.",
       "evento": ""
     },
@@ -977,20 +977,20 @@
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "murmullo": "risaProfe1",
       "text": "Exactamente.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Una vez terminan las cuatro fases, comienza un nuevo turno.",
       "evento": ""
     },
     {
       "characterId": "profe",
-      "characterName": "Mentor",
+      "characterName": "Profesor Merkle",
       "text": "Me dejo ya de explicaciones y pruebalo tu mismo:",
       "evento": ""
     }
