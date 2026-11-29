@@ -31,15 +31,15 @@ public class BotonTransaccion : MonoBehaviour
     // Sin transacciones de 1-2u, que harían trivial llenar el bloque exacto.
     // Con estos pesos, entre 5-6 cajitas hay una combinación que suma 10u un ~35-45% de las veces,
     // y encontrarla a tiempo mientras gira la ruleta deja el bloque perfecto en ~1-2 de cada 10
-    public TipoTransaccion[] tipos =
+    private static readonly TipoTransaccion[] tipos =
     {
         new TipoTransaccion("Transfer", 1, 1, 1),
         new TipoTransaccion("Approve",  1, 2, 1),
-        new TipoTransaccion("Claim",    2, 3, 4),
+        new TipoTransaccion("Claim",    2, 3, 3),
         new TipoTransaccion("Mint",     3, 3, 3),
-        new TipoTransaccion("Swap",     3, 5, 2),
-        new TipoTransaccion("Deposit",  4, 8, 2),
-        new TipoTransaccion("Withdraw", 5, 9, 2),
+        new TipoTransaccion("Swap",     4, 5, 2),
+        new TipoTransaccion("Deposit",  5, 8, 2),
+        new TipoTransaccion("Withdraw", 6, 9, 2),
     };
     public AssetsManager assets; // Referencia al script de Assets para modificar USD
 
