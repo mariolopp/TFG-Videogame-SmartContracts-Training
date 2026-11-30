@@ -24,10 +24,10 @@ MonoBehaviour:
   maxTraders: 3
   delayBetweenTraders: 0.75
   traderWalkDuration: 0.9
-  traderTradeAmountRange: {x: 2.5, y: 8}
-  trendBiasProbability: 0.67
-  trendExhaustionMultiplier: 1.5
-  randomShockChance: 0.24
+  traderTradeAmountRange: {x: 3, y: 8}
+  trendBiasProbability: 0.82
+  trendExhaustionMultiplier: 2.5
+  randomShockChance: 0.2
   shockAmountMultiplierRange: {x: 1.5, y: 3}
   chanceLiquidityTurnHappens: 0.4
   minLiquidityProviders: 2
@@ -35,8 +35,8 @@ MonoBehaviour:
   minLiquidityChangeFraction: 0.1
   maxLiquidityChangeFraction: 0.3
   chanceProviderAdds: 0.66
-  minimumReserveBTC: 7
-  minimumReserveETH: 10
+  minimumReserveBTC: 5
+  minimumReserveETH: 7
   providerWalkDuration: 0.8
   delayBetweenProviders: 1
   colorLiquidityAdd: {r: 0.3, g: 0.85, b: 0.4, a: 1}

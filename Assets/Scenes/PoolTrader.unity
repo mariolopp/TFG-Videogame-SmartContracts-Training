@@ -9652,6 +9652,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1576762933}
   - component: {fileID: 1576762932}
+  - component: {fileID: 1576762934}
   m_Layer: 0
   m_Name: PriceManager
   m_TagString: Untagged
@@ -9694,6 +9695,7 @@ MonoBehaviour:
   imgETH: {fileID: 660736703}
   currentChainFee: 0.05
   feeDisplayText: {fileID: 2115595655}
+  feeWarningFeedback: {fileID: 1576762934}
   assets: {fileID: 0}
 --- !u!4 &1576762933
 Transform:
@@ -9710,6 +9712,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1576762934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1576762931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e78edee957c242a19f0f11f1118a7b10, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  feeBagIcon: {fileID: 1937023631}
+  feeDisplayText: {fileID: 2115595655}
 --- !u!1 &1611168957
 GameObject:
   m_ObjectHideFlags: 0
@@ -12169,7 +12185,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.88, g: 0.88, b: 0.88, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

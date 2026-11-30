@@ -31,7 +31,7 @@ public class MarketTrend
     public bool ShouldFollowTrend()
     {
         UpdateExhaustion();
-        if (trendExhausted) return Random.value < 0.5f;
+        if (trendExhausted) return Random.value < 0.7f;
         return Random.value < config.trendBiasProbability;
     }
 

@@ -229,7 +229,7 @@ public class PoolTraderTurnManager : MonoBehaviour
         else if (followTrend)
             buyBTC = marketTrend.CurrentTrend == MarketTrend.TrendAsset.BTC;
         else
-            buyBTC = Random.value < 0.5f;
+            buyBTC = marketTrend.CurrentTrend != MarketTrend.TrendAsset.BTC;
 
         float amount = Random.Range(config.traderTradeAmountRange.x, config.traderTradeAmountRange.y);
         if (isShockTurn)
@@ -272,7 +272,7 @@ public class PoolTraderTurnManager : MonoBehaviour
                 ? priceManager.TryAddLiquidity(fraction)
                 : priceManager.TryRemoveLiquidity(fraction, config.minimumReserveBTC, config.minimumReserveETH);
 
-            //if (!success) return; // orden ignorada (mínimo violado) -> sin animación de monedas
+            if (!success) return; // orden ignorada (mínimo violado) -> sin animación de monedas
 
             float btcDelta = Mathf.Abs(priceManager.GetReserveA() - btcBefore);
             float ethDelta = Mathf.Abs(priceManager.GetReserveB() - ethBefore);

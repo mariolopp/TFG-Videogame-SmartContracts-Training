@@ -46,10 +46,8 @@ public class PriceManager : MonoBehaviour
     [Header("Fees")]
     [SerializeField] private float currentChainFee = 0.05f;
     [SerializeField] private TMP_Text feeDisplayText; // NUEVO: cuadro persistente "Fee actual: 0.05"
+    [SerializeField] private FeeWarningFeedback feeWarningFeedback;
     [SerializeField] private AssetsManager assets;    // NUEVO: para cobrar la fee en bolsas
-
-
-    private Coroutine feeAnimCoroutine;
 
     public static event Action<float, float> OnTrade;
 
@@ -158,12 +156,7 @@ public class PriceManager : MonoBehaviour
             PlayErrorSound();
             return;
         }
-        if (assets != null && assets.usd < currentChainFee) // NUEVO: chequeo de bolsas suficientes
-        {
-            Debug.LogWarning("PriceManager: bolsas insuficientes para pagar la fee.");
-            PlayErrorSound();
-            return;
-        }
+        if (!CheckFeeBalance()) return;
 
         PlaySlippageAlertIfHigh(sellingA: false);
         float amountOut = ExecuteTrade(sellingA: false, tradeAmount, touchUserBalances: true);
@@ -183,12 +176,7 @@ public class PriceManager : MonoBehaviour
             PlayErrorSound();
             return;
         }
-        if (assets != null && assets.usd < currentChainFee) // NUEVO
-        {
-            Debug.LogWarning("PriceManager: bolsas insuficientes para pagar la fee.");
-            PlayErrorSound();
-            return;
-        }
+        if (!CheckFeeBalance()) return;
 
         PlaySlippageAlertIfHigh(sellingA: true);
         float amountOut = ExecuteTrade(sellingA: true, tradeAmount, touchUserBalances: true);
@@ -198,6 +186,20 @@ public class PriceManager : MonoBehaviour
         OnTrade?.Invoke(tradeAmount, amountOut);
         UpdateUI();
     }
+
+    private bool CheckFeeBalance()
+    {
+        if (assets != null && assets.usd < currentChainFee)
+        {
+            Debug.LogWarning("PriceManager: bolsas insuficientes para pagar la fee.");
+            PlayErrorSound();
+            if (isActiveAndEnabled && feeWarningFeedback != null) feeWarningFeedback.Play();
+            return false;
+        }
+
+        return true;
+    }
+
     // Se utiliza para alternar las imágenes en el caso que el usuario cambie el orden de visualización de precio
     public void OnView()
     {
