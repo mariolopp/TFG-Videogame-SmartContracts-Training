@@ -25,7 +25,7 @@ MonoBehaviour:
   delayBetweenTraders: 0.75
   traderWalkDuration: 0.9
   traderTradeAmountRange: {x: 3, y: 8}
-  trendBiasProbability: 0.82
+  trendBiasProbability: 0.85
   trendExhaustionMultiplier: 2.5
   randomShockChance: 0.2
   shockAmountMultiplierRange: {x: 1.5, y: 3}
